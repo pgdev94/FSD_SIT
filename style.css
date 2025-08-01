@@ -1,0 +1,113 @@
+*{
+    margin: 10px;
+    padding: 0;
+}
+.main-cont{
+    width: 100%;
+    height: 100vh;
+}
+.new-layout{
+    width: 100%;
+    height: 100vh;
+    background-color: white;
+}
+.first{
+   width: 100%;
+    height: 20%;
+    background-color: white; 
+    display: flex;
+    margin: 2%;
+}
+.f-1{
+    width: 100%;
+    height: 100%;
+    background-color: rgb(0, 145, 255);
+}
+.f-2{
+    width: 100%;
+    height: 100%;
+    background-color: rgb(0, 145, 255);
+}
+.second{
+   width: 100%;
+    height: 30%;
+    background-color: white; 
+    display: flex;
+    margin: 2%;
+}
+.second-1{
+    width: 100%;
+    height: 100%;
+    background-color: goldenrod;
+}
+
+.third {
+    width:100%;
+    height:30%;
+    display: flex;
+    margin: 2%;
+}
+.third-1{
+    width: 80%;
+    height: 100%;
+    background-color: greenyellow;
+}
+.third-2{
+    width: 80%;
+    height: 100%;
+    background-color: greenyellow;
+}
+.third-3{
+    width: 80%;
+    height: 100%;
+    background-color: greenyellow;
+}
+
+.fourth{
+   width: 100%;
+    height: 20%;
+    background-color: white; 
+    display: flex;
+    margin: 2%;
+}
+.fourth-1{
+    width: 25%;
+    height: 100%;
+    background-color: red;
+}
+
+.fourth-2{
+    width: 25%;
+    height: 100%;
+    background-color: red;
+}
+
+.fourth-3{
+    width: 25%;
+    height: 100%;
+    background-color: red;
+}
+
+.fourth-4{
+    width: 25%;
+    height: 100%;
+    background-color: red;
+}
+
+@media (min-width : 768px) {
+
+    .second{
+        display: flex;
+    }
+}
+
+@media (min-width : 1024px) {
+
+   .first{
+    height: 33%;
+   }
+   .second{
+    height: 33%;
+   }
+    
+}
